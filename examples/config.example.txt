@@ -1,0 +1,10 @@
+# Example runtime configuration (key = value). Mirrors SolverConfig fields.
+max_time_seconds = 120
+ModoOptimizacion = PRIORITY        # PRIORITY | LINES
+OverbookingPct = 15                # only effective in LINES mode
+IgnoreChannelCapacity = False
+MaxOrdersPerMachine = 5            # 0 = unlimited
+TwoPhase = YES
+Phase1PriorityThreshold = 1000
+WorkshopInPhase1 = YES
+AssignmentBonus = 0
